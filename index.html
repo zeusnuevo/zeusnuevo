@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeus Nuevo — Virtual Assistant &amp; Designer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="nav-logo" href="#home">Zeus <span>Nuevo</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#figma">Figma</a></li>
+    <li><a href="#notion">Notion</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <div class="hero-left">
+    <div class="hero-eyebrow">Available for hire &mdash; 10&ndash;20 hrs / week</div>
+    <h1 class="hero-heading">
+      This is your<br>Virtual Assistant,
+      <em>Zeus Nuevo.</em>
+    </h1>
+    <p class="hero-sub">Tech-savvy VA specializing in admin support, data management, and graphic design. Based in San Mateo, Rizal &mdash; working with clients worldwide.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-gold">Hire Me</a>
+      <a href="#portfolio" class="btn btn-ghost">View Portfolio &rarr;</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-photo-wrap">
+      <div class="hero-photo-bg"></div>
+      <img class="hero-photo" src="assets/images/zeus.png" alt="Zeus Nuevo">
+      <div class="hero-badge">
+        <div class="hero-badge-num">4+</div>
+        <div class="hero-badge-label">Projects done</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll down
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <p class="s-label">What I Offer</p>
+  <h2 class="s-title">My <em>specialties</em></h2>
+  <div class="services-grid">
+    <div class="svc reveal">
+      <div class="svc-num">01</div>
+      <div class="svc-name">Admin &amp; Data Support</div>
+      <div class="svc-desc">Email and inbox management, spreadsheet cleaning, file organization, web research, and professional email drafting. Your back-office, handled.</div>
+      <div class="svc-tags">
+        <span class="stag">Google Workspace</span>
+        <span class="stag">Excel</span>
+        <span class="stag">Notion</span>
+        <span class="stag">Research</span>
+      </div>
+    </div>
+    <div class="svc reveal">
+      <div class="svc-num">02</div>
+      <div class="svc-name">Graphic Design</div>
+      <div class="svc-desc">Event materials, social media graphics, posters, tarpaulins, and presentation decks. Every piece designed with clarity and visual impact.</div>
+      <div class="svc-tags">
+        <span class="stag">Canva</span>
+        <span class="stag">Figma</span>
+        <span class="stag">PowerPoint</span>
+      </div>
+    </div>
+    <div class="svc reveal">
+      <div class="svc-num">03</div>
+      <div class="svc-name">Tech &amp; Web Support</div>
+      <div class="svc-desc">WordPress updates, HTML/CSS fixes, tool setup for Notion, Trello, or Asana, and digital workspace organization for your team.</div>
+      <div class="svc-tags">
+        <span class="stag">WordPress</span>
+        <span class="stag">HTML/CSS</span>
+        <span class="stag">Trello</span>
+        <span class="stag">ChatGPT</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <p class="s-label">Design Work</p>
+  <h2 class="s-title">Graphic <em>portfolio</em></h2>
+  <p class="port-intro">Event materials and tarpaulins designed for Kadiwa San Mateo &mdash; a youth community organization based in Rizal. Click any piece to view full size.</p>
+  <div class="port-grid">
+    <div class="port-item wide reveal" onclick="openModal('assets/images/palaro-ng-lahi.jpg')">
+      <img src="assets/images/palaro-ng-lahi.jpg" alt="Palaro ng Lahi backdrop">
+      <div class="port-overlay">
+        <div class="port-tag">Event Backdrop &bull; Canva</div>
+        <div class="port-name">Palaro ng Lahi 2026</div>
+        <div class="port-sub">Kadiwa San Mateo &mdash; Dulong Bayan Elementary School</div>
+      </div>
+    </div>
+    <div class="port-item reveal" onclick="openModal('assets/images/team-building.jpg')">
+      <img src="assets/images/team-building.jpg" alt="Team Building poster">
+      <div class="port-overlay">
+        <div class="port-tag">Event Poster &bull; Canva</div>
+        <div class="port-name">Team Building — Kindness Speaks</div>
+        <div class="port-sub">Kadiwa Monthly Meetup &bull; Feb 22, 2026</div>
+      </div>
+    </div>
+    <div class="port-item reveal" onclick="openModal('assets/images/get-together.jpg')">
+      <img src="assets/images/get-together.jpg" alt="Get Together tarpaulin">
+      <div class="port-overlay">
+        <div class="port-tag">Event Tarpaulin &bull; Canva</div>
+        <div class="port-name">Kadiwa Get Together</div>
+        <div class="port-sub">San Mateo Locale &bull; Jan 25, 2026</div>
+      </div>
+    </div>
+    <div class="port-item reveal" onclick="openModal('assets/images/fun-walk.jpg')">
+      <img src="assets/images/fun-walk.jpg" alt="Fun Walk 2026 poster">
+      <div class="port-overlay">
+        <div class="port-tag">Event Poster &bull; Canva</div>
+        <div class="port-name">Fun Walk 2026</div>
+        <div class="port-sub">Kadiwa Monthly Meetup &bull; June 12, 2026</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER WORK -->
+<section id="other">
+  <p class="s-label">More Work</p>
+  <h2 class="s-title">Other <em>projects</em></h2>
+  <div class="other-grid">
+    <div class="other-card reveal">
+      <span class="other-icon">📊</span>
+      <div class="other-name">Excel &amp; Sheets</div>
+      <div class="other-desc">Data tracking spreadsheets, project trackers, content calendars, and reporting templates built for clarity and accuracy.</div>
+      <a href="#contact" class="other-link">Request samples &rarr;</a>
+    </div>
+    <div class="other-card reveal">
+      <span class="other-icon">🎨</span>
+      <div class="other-name">Figma Mockups</div>
+      <div class="other-desc">Website layouts and app interface designs built in Figma for HCI coursework and personal projects.</div>
+      <a href="#figma" class="other-link">View designs &rarr;</a>
+    </div>
+    <div class="other-card reveal">
+      <span class="other-icon">📋</span>
+      <div class="other-name">Notion Workspace</div>
+      <div class="other-desc">BSIT college planner with semester tracking, task management, and organized study resources.</div>
+      <a href="#notion" class="other-link">See workspace &rarr;</a>
+    </div>
+    <div class="other-card reveal">
+      <span class="other-icon">📁</span>
+      <div class="other-name">Drive Systems</div>
+      <div class="other-desc">Folder structures, naming conventions, and file management systems for organizations and teams.</div>
+      <a href="#contact" class="other-link">Ask me about this &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- FIGMA SECTION -->
+<section id="figma">
+  <p class="s-label">UI / UX Work</p>
+  <h2 class="s-title">Figma <em>designs</em></h2>
+  <p class="samples-intro">Website and app interface mockups built as part of Human-Computer Interaction coursework. Click any tab to switch projects, or open in Figma for full detail.</p>
+
+  <div class="figma-tabs">
+    <button class="ftab active" onclick="switchFigma(0)">Lab Act. 3</button>
+    <button class="ftab" onclick="switchFigma(1)">Lab Act. 5</button>
+    <button class="ftab" onclick="switchFigma(2)">Lab Act. 4</button>
+    <button class="ftab" onclick="switchFigma(3)">Lab Act. 2</button>
+  </div>
+
+  <div class="figma-frames">
+    <div class="figma-frame active" id="ff0">
+      <iframe
+        src="https://embed.figma.com/design/KAbb3z9tKcjQ2mpNXSxkLT/HCI---LAB-ACT.-3?node-id=2189-43&embed-host=share"
+        allowfullscreen loading="lazy">
+      </iframe>
+      <a class="figma-open" href="https://www.figma.com/design/KAbb3z9tKcjQ2mpNXSxkLT/HCI---LAB-ACT.-3?node-id=2189-43" target="_blank">Open in Figma &rarr;</a>
+    </div>
+    <div class="figma-frame" id="ff1">
+      <iframe
+        src="https://embed.figma.com/design/yIdyyh0JBKedYW5nN6hmix/Lab-Act.-5?node-id=161-106&embed-host=share"
+        allowfullscreen loading="lazy">
+      </iframe>
+      <a class="figma-open" href="https://www.figma.com/design/yIdyyh0JBKedYW5nN6hmix/Lab-Act.-5?node-id=161-106" target="_blank">Open in Figma &rarr;</a>
+    </div>
+    <div class="figma-frame" id="ff2">
+      <iframe
+        src="https://embed.figma.com/design/AlZBeBlWNDHOQBrECWF5KM/Lab-Act.-4?node-id=109-33&embed-host=share"
+        allowfullscreen loading="lazy">
+      </iframe>
+      <a class="figma-open" href="https://www.figma.com/design/AlZBeBlWNDHOQBrECWF5KM/Lab-Act.-4?node-id=109-33" target="_blank">Open in Figma &rarr;</a>
+    </div>
+    <div class="figma-frame" id="ff3">
+      <iframe
+        src="https://embed.figma.com/design/ZBiQIcAoRTAxUG5rHtJ6A4/HCI---LAB-ACT.-2?node-id=69-169&embed-host=share"
+        allowfullscreen loading="lazy">
+      </iframe>
+      <a class="figma-open" href="https://www.figma.com/design/ZBiQIcAoRTAxUG5rHtJ6A4/HCI---LAB-ACT.-2?node-id=69-169" target="_blank">Open in Figma &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- NOTION SECTION -->
+<section id="notion">
+  <p class="s-label">Organization &amp; Planning</p>
+  <h2 class="s-title">Notion <em>workspace</em></h2>
+  <p class="samples-intro">A structured BSIT college planner built in Notion — tracking subjects, schedules, tasks, and semester goals. Demonstrates real-world workspace organization skills.</p>
+  <div class="notion-gallery reveal">
+    <div class="notion-grid">
+      <div class="notion-img-wrap" onclick="openModal('assets/images/notion-1.jpg')">
+        <img src="assets/images/notion-1.jpg" alt="Notion planner - Quantitative and System Integration subjects">
+        <div class="notion-img-overlay">
+          <span>Quantitative &amp; System Integration tracking</span>
+        </div>
+      </div>
+      <div class="notion-img-wrap" onclick="openModal('assets/images/notion-2.jpg')">
+        <img src="assets/images/notion-2.jpg" alt="Notion planner - Information Management and Operating Systems">
+        <div class="notion-img-overlay">
+          <span>Information Management &amp; OS subjects</span>
+        </div>
+      </div>
+      <div class="notion-img-wrap" onclick="openModal('assets/images/notion-3.jpg')">
+        <img src="assets/images/notion-3.jpg" alt="Notion planner - OOP and IT Elective subjects">
+        <div class="notion-img-overlay">
+          <span>OOP &amp; IT Elective App Dev tracking</span>
+        </div>
+      </div>
+    </div>
+    <a class="figma-open" href="https://tinted-den-c56.notion.site/BSIT-2nd-Year-2nd-Sem-017127032d604bae846b24358c5f481d" target="_blank">Open full workspace in Notion &rarr;</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="reveal">
+    <p class="s-label">About Me</p>
+    <h2 class="s-title">Detail-oriented.<br><em>Tech-forward.</em><br>Reliable.</h2>
+    <p class="about-body">I'm Zeus, a 2nd year BS Information Technology student from San Mateo, Rizal. I help businesses and organizations stay organized and run smoothly &mdash; handling the digital tasks that eat up your time.</p>
+    <p class="about-body">My IT background means I pick up new tools fast, troubleshoot without hand-holding, and always deliver clean, accurate work.</p>
+    <div class="about-stats">
+      <div>
+        <div class="stat-n">4+</div>
+        <div class="stat-l">Projects done</div>
+      </div>
+      <div>
+        <div class="stat-n">10–20</div>
+        <div class="stat-l">Hrs / week</div>
+      </div>
+      <div>
+        <div class="stat-n">100%</div>
+        <div class="stat-l">Remote-ready</div>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill">Google Workspace</span>
+      <span class="pill">Canva</span>
+      <span class="pill">Figma</span>
+      <span class="pill">Excel</span>
+      <span class="pill">Notion</span>
+      <span class="pill">WordPress</span>
+      <span class="pill">HTML / CSS</span>
+      <span class="pill">ChatGPT</span>
+    </div>
+  </div>
+  <div class="about-right reveal">
+    <div class="about-deco"></div>
+    <div class="skill-card">
+      <div class="skill-card-head">Zeus Nuevo</div>
+      <div class="skill-card-sub">General VA &bull; Data &amp; Design &bull; San Mateo, Rizal</div>
+      <div class="skill-row">
+        <span class="skill-lbl">Canva</span>
+        <div class="skill-track"><div class="skill-fill" data-w="92%"></div></div>
+        <span class="skill-pct">92%</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-lbl">G Workspace</span>
+        <div class="skill-track"><div class="skill-fill" data-w="90%"></div></div>
+        <span class="skill-pct">90%</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-lbl">Excel</span>
+        <div class="skill-track"><div class="skill-fill" data-w="85%"></div></div>
+        <span class="skill-pct">85%</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-lbl">Figma</span>
+        <div class="skill-track"><div class="skill-fill" data-w="75%"></div></div>
+        <span class="skill-pct">75%</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-lbl">Notion</span>
+        <div class="skill-track"><div class="skill-fill" data-w="70%"></div></div>
+        <span class="skill-pct">70%</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-lbl">HTML / CSS</span>
+        <div class="skill-track"><div class="skill-fill" data-w="65%"></div></div>
+        <span class="skill-pct">65%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="s-label">Get In Touch</p>
+  <h2 class="s-title">Ready to work <em>together?</em></h2>
+  <p class="contact-sub">Available 10&ndash;20 hours per week &bull; Flexible schedule &bull; Fast response time</p>
+  <div class="contact-row">
+    <a href="mailto:johnzeus_nuevo@gmail.com" class="c-link">&#9993; Email Me</a>
+    <a href="https://onlinejobs.ph" class="c-link" target="_blank">&#128279; OnlineJobs.ph</a>
+    <a href="https://linkedin.com" class="c-link" target="_blank">&#128188; LinkedIn</a>
+  </div>
+  <p class="footer-note">&copy; 2026 John Zeus Nuevo &bull; Hosted on GitHub Pages</p>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal" onclick="closeModal()">
+  <button class="modal-x" onclick="closeModal()">&times;</button>
+  <img src="" id="mimg" alt="Portfolio preview">
+</div>
+
+<script>
+  // Nav scroll effect
+  window.addEventListener('scroll', () => {
+    document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Scroll reveal + animate skill bars when in view
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('on');
+        e.target.querySelectorAll('.skill-fill').forEach(b => {
+          b.style.width = b.dataset.w;
+        });
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+  // Stagger children
+  document.querySelectorAll('.svc').forEach((c,i) => c.style.transitionDelay = (i * 0.12) + 's');
+  document.querySelectorAll('.other-card').forEach((c,i) => c.style.transitionDelay = (i * 0.1) + 's');
+
+  // Figma tab switcher
+  function switchFigma(index) {
+    document.querySelectorAll('.ftab').forEach((t,i) => t.classList.toggle('active', i===index));
+    document.querySelectorAll('.figma-frame').forEach((f,i) => f.classList.toggle('active', i===index));
+  }
+
+  // Modal
+  function openModal(src) {
+    document.getElementById('mimg').src = src;
+    document.getElementById('modal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('modal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+
+</body>
+</html>
